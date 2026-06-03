@@ -1,0 +1,22 @@
+[project]
+name = "rag-pipeline-chatbot"
+version = "0.1.0"
+description = "A small RAG service: ingest documents, embed them into a vector store, and stream grounded answers."
+readme = "README.md"
+requires-python = ">=3.14"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = [
+    "aiohttp>=3.10.0",
+    "asyncpg>=0.31.0",
+    "azure-ai-documentintelligence>=1.0.2",
+    "azure-servicebus>=7.14.3",
+    "azure-storage-blob>=12.20.0",
+    "fastapi[standard]>=0.136.3",
+    "openai>=2.40.0",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.0.0",
+    "python-dotenv>=1.2.2",
+    "qdrant-client>=1.18.0",
+    "structlog>=25.5.0",
+]
